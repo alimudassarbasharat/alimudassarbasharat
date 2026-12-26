@@ -111,6 +111,8 @@ flowchart LR
 
 <div align="center">
 
-**Open to senior backend, full-stack and AI platform roles, including relocation.**
+**Identity, AI and the backend behind them.**
+
+Projects and case studies: [ali-mudassar.vercel.app](https://ali-mudassar.vercel.app)
 
 </div>
