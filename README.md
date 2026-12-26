@@ -61,6 +61,7 @@ flowchart LR
 |:---|:---|:---|
 | **[Shufti Pro](https://shuftipro.com)** | KYC/KYB identity verification and fraud prevention | Verification modules, liveness and anti-spoofing, access control, AES-256 |
 | **[Facia](https://facia.ai)** | Facial recognition and deepfake detection | Frontend and backend, OCR verification, deepfake and liveness checks |
+| **[AML Watcher](https://amlwatcher.com)** | Sanctions, watchlist, PEP and adverse-media screening with transaction monitoring | Compliance and AML screening product |
 | **[WhistleIt](https://whistleit.io)** | Real-time workplace messaging | Architected the platform |
 | **Workforce SaaS** | Payroll, leave and performance | Multi-tenant architecture for 500+ organizations, 20,000+ users |
 
